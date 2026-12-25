@@ -1,0 +1,23 @@
+# Local datasets (keep the directory in Git)
+/data/*
+!/data/.gitkeep
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor configuration
+.idea/
+.vscode/
+
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
